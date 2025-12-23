@@ -1,0 +1,58 @@
+body{
+    align-items: center;
+    justify-content: center;
+}
+    
+    
+
+
+.heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section{
+    width: 800px;
+    height: 900px;
+    justify-content: center;
+    align-items: center;
+    border: 2px black solid;
+    background-color: aqua;
+    border-radius: 5px;
+    margin-left: 250px;
+    
+}
+.startbtn{
+    display: flex;
+    justify-content: center;
+
+}
+.btn{
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    margin-left: 350px;
+
+}
+#number{
+    align-items: center;
+    display: flex;
+    justify-items: center;
+    margin-left: 35px;
+    font-size: 50px;
+
+}
+button{
+    border: 2px solid black;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    /* width: 30px;
+    height: 20px; */
+    
+}
+.startt{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Number Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section>
+      <h2 class="heading">ランダムナンバーピッカ</h2>
+      <p class="startt">
+        From :
+        <input type="number" id="min" value="1" />
+        To :
+        <input type="number" id="max" value="50" />
+      </p>
+      <div class="btn">
+        <h1 id="number">-</h1>
+        <button id="startbtn">開始</button>
+        <button id="stopbtn">ストップ</button>
+      </div>
+    </section>
+
+    <script>
+      let interval;
+
+      const numberR = document.getElementById("number");
+      const minN = document.getElementById("min");
+      const maxX = document.getElementById("max");
+      const startbtn = document.getElementById("startbtn");
+      const stopbtn = document.getElementById("stopbtn");
+
+      startbtn.addEventListener("click", () => {
+        const min = parseInt(minN.value);
+        const max = parseInt(maxX.value);
+
+        if (isNaN(min) || isNaN(max) || min > max) {
+          alert("エラー発生しました。正しく入力してください。");
+          return;
+        }
+
+        clearInterval(interval);
+        interval = setInterval(() => {
+          const randomNum = Math.floor(Math.random() * (max - min + 1)) + min;
+          numberR.textContent = randomNum;
+        }, 100);
+      });
+
+      stopbtn.addEventListener("click", () => {
+        clearInterval(interval);
+      });
+    </script>
+  </body>
+</html>
